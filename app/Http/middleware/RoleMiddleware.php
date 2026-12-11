@@ -26,7 +26,8 @@ class RoleMiddleware
         }
 
         // Jika tidak punya akses, kembalikan ke dashboard masing-masing
-        return redirect('/dashboard-' . strtolower($userRole))
+       
+        return redirect()->route('dashboard')
             ->with('error', 'Anda tidak memiliki akses ke halaman tersebut.');
     }
 }

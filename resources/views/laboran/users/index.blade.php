@@ -260,7 +260,7 @@
     function singleDelete(userId, userName) {
         if (confirm(`Apakah Anda yakin ingin menghapus akun ${userName}?`)) {
             const form = document.getElementById('formSingleDelete');
-            form.action = `/users/${userId}`;
+            form.action = "{{ route('laboran.users.index') }}/" + userId;
             form.submit();
         }
     }

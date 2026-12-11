@@ -191,11 +191,12 @@ class TugasController extends Controller
     public function kumpul(Request $request, $id)
     {
         $request->validate([
-            'file_tugas' => 'required|file|max:5120|extensions:pdf,doc,docx,xls,xlsx,pkt,pka,zip,rar',
+            'file_tugas' => 'required|file|max:10240|extensions:pdf,docx,xls,xlsx,ppt,pptx',
         ], [
             'file_tugas.required'   => 'File tugas wajib diunggah.',
-            'file_tugas.max'        => 'Ukuran file maksimal 5 MB.',
-            'file_tugas.extensions' => 'Format file ditolak! Hanya boleh mengunggah file PDF, Word, Excel, Packet Tracer (.pkt/.pka), atau ZIP/RAR.',
+            'file_tugas.file'       => 'Berkas yang diunggah tidak valid.',
+            'file_tugas.max'        => 'Ukuran file maksimal 10 MB.',
+            'file_tugas.extensions' => 'Format file ditolak! Hanya boleh mengunggah file PDF, Word (.docx), Excel (.xls/.xlsx), atau PowerPoint (.ppt/.pptx).',
         ]);
 
         $tugas = Tugas::with(['mataKuliah.kelompok.anggota'])->findOrFail($id);

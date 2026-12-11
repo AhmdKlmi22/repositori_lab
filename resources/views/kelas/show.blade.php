@@ -495,9 +495,9 @@
     </div>
 </div>
 
-{{-- MODAL UPLOAD TUGAS MAHASISWA --}}
+{{-- MODUL UPLOAD TUGAS MAHASISWA --}}
 @if ($role === 'Mahasiswa')
-<div id="uploadModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+<div id="uploadModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl">
         <div class="flex items-center justify-between mb-4">
             <h3 class="text-lg font-bold text-slate-800">Unggah Berkas Tugas</h3>
